@@ -1,0 +1,173 @@
+                                                   The Jenner System               05:50 Monday, December 28, 2026     1
+
+                                     Obs    test        score     detect     count
+
+                                      1     never         0      notlikel      13
+                                      2     never         0      somewhat      77
+                                      3     never         0      verylike     144
+                                      4     overoney      1      notlikel       4
+                                      5     overoney      1      somewhat      16
+                                      6     overoney      1      verylike      54
+                                      7     withinpa      2      notlikel       1
+                                      8     withinpa      2      somewhat      12
+                                      9     withinpa      2      verylike      91
+
+
+                                                   The Jenner System               05:50 Monday, December 28, 2026     2
+
+                                                   The FREQ Procedure
+
+                                                Table of test by detect
+
+                                      test      detect
+
+                                      Frequency|
+                                      Expected |
+                                      Percent  |
+                                      Row Pct  |
+                                      Col Pct  |notlikel|somewhat|verylike|  Total
+                                      ---------+--------+--------+--------+
+                                      never    |     13 |     77 |    144 |    234
+                                               | 10.223 | 59.636 | 164.14 |
+                                               |   3.16 |  18.69 |  34.95 |  56.80
+                                               |   5.56 |  32.91 |  61.54 |
+                                               |  72.22 |  73.33 |  49.83 |
+                                      ---------+--------+--------+--------+
+                                      overoney |      4 |     16 |     54 |     74
+                                               |  3.233 | 18.859 | 51.908 |
+                                               |   0.97 |   3.88 |  13.11 |  17.96
+                                               |   5.41 |  21.62 |  72.97 |
+                                               |  22.22 |  15.24 |  18.69 |
+                                      ---------+--------+--------+--------+
+                                      withinpa |      1 |     12 |     91 |    104
+                                               | 4.5437 | 26.505 | 72.951 |
+                                               |   0.24 |   2.91 |  22.09 |  25.24
+                                               |   0.96 |  11.54 |  87.50 |
+                                               |   5.56 |  11.43 |  31.49 |
+                                      ---------+--------+--------+--------+
+                                      Total          18      105      289      412
+                                                   4.37    25.49    70.15   100.00
+
+                                         Statistics for Table of test by detect
+
+                                 Statistic                     DF       Value      Prob
+                                 ------------------------------------------------------
+                                 Chi-Square                     4     24.1481    <.0001
+                                 Likelihood Ratio Chi-Square    4     26.7969    <.0001
+                                 Mantel-Haenszel Chi-Square     1     21.2957    <.0001
+                                 Phi Coefficient                       0.2421
+                                 Contingency Coefficient               0.2353
+                                 Cramer's V                            0.1712
+
+                                  WARNING: 22% of the cells have expected counts less
+                                           than 5. Chi-Square may not be a valid test.
+
+                                                   Sample Size = 412
+
+
+                                                   The Jenner System               05:50 Monday, December 28, 2026     3
+
+                                                   The FREQ Procedure
+
+                                                Table of test by detect
+
+                                      test      detect
+
+                                      Frequency|
+                                      Expected |
+                                      Percent  |
+                                      Row Pct  |
+                                      Col Pct  |notlikel|somewhat|verylike|  Total
+                                      ---------+--------+--------+--------+
+                                      never    |     13 |     77 |    144 |    234
+                                               | 10.223 | 59.636 | 164.14 |
+                                               |   3.16 |  18.69 |  34.95 |  56.80
+                                               |   5.56 |  32.91 |  61.54 |
+                                               |  72.22 |  73.33 |  49.83 |
+                                      ---------+--------+--------+--------+
+                                      overoney |      4 |     16 |     54 |     74
+                                               |  3.233 | 18.859 | 51.908 |
+                                               |   0.97 |   3.88 |  13.11 |  17.96
+                                               |   5.41 |  21.62 |  72.97 |
+                                               |  22.22 |  15.24 |  18.69 |
+                                      ---------+--------+--------+--------+
+                                      withinpa |      1 |     12 |     91 |    104
+                                               | 4.5437 | 26.505 | 72.951 |
+                                               |   0.24 |   2.91 |  22.09 |  25.24
+                                               |   0.96 |  11.54 |  87.50 |
+                                               |   5.56 |  11.43 |  31.49 |
+                                      ---------+--------+--------+--------+
+                                      Total          18      105      289      412
+                                                   4.37    25.49    70.15   100.00
+
+                                         Statistics for Table of test by detect
+
+                                 Statistic                     DF       Value      Prob
+                                 ------------------------------------------------------
+                                 Chi-Square                     4     24.1481    <.0001
+                                 Likelihood Ratio Chi-Square    4     26.7969    <.0001
+                                 Mantel-Haenszel Chi-Square     1     21.2957    <.0001
+                                 Phi Coefficient                       0.2421
+                                 Contingency Coefficient               0.2353
+                                 Cramer's V                            0.1712
+
+                                  WARNING: 22% of the cells have expected counts less
+                                           than 5. Chi-Square may not be a valid test.
+
+
+                                 Statistic                              Value       ASE
+                                 ------------------------------------------------------
+                                 Gamma                                 0.4460    0.0818
+                                 Kendall's Tau-b                       0.2193    0.0402
+                                 Stuart's Tau-c                        0.1666    0.0315
+
+                                 Somers' D C|R                         0.1910    0.0359
+                                 Somers' D R|C                         0.2518    0.0464
+
+                                 Pearson Correlation                   0.2276    0.0401
+                                 Spearman Correlation                  0.2344    0.0429
+
+                                 Lambda Asymmetric C|R                 0.0000    0.0000
+                                 Lambda Asymmetric R|C                 0.0000    0.0000
+                                 Lambda Symmetric                      0.0000    0.0000
+
+                                 Uncertainty Coefficient C|R           0.0443    0.0156
+                                 Uncertainty Coefficient R|C           0.0333    0.0118
+                                 Uncertainty Coefficient Symmetric     0.0380    0.0134
+
+                                         Row Scores for Table of test by detect
+
+                                                 Using the Table Scores
+
+                                                 test            Score
+                                                 ---------------------
+                                                 never               1
+                                                 overoney            2
+                                                 withinpa            3
+
+                                       Column Scores for Table of test by detect
+
+                                                 Using the Table Scores
+
+                                                 detect          Score
+                                                 ---------------------
+                                                 notlikel            1
+                                                 somewhat            2
+                                                 verylike            3
+
+                                                   Sample Size = 412
+
+
+                                         Summary Statistics for test by detect
+
+                               Cochran-Mantel-Haenszel Statistics (Based on Table Scores)
+
+                            Statistic    Alternative Hypothesis    DF       Value      Prob
+                            ---------------------------------------------------------------
+                                1        Nonzero Correlation        1     21.2957    <.0001
+                                2        Row Mean Scores Differ     2     21.5521    <.0001
+                                3        General Association        4     24.0894    <.0001
+
+
+                                                Total Sample Size = 412
+

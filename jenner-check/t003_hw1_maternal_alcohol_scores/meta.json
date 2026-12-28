@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_hw1_maternal_alcohol_scores",
+  "source_file": "ScriptHomeWorkOne.sas",
+  "source_blob_sha": "d5512c9a3298a5498f278292f34e7de086627fa4",
+  "source_commit": "1c3d78726f1d0cd3af0d9a0e745350ceaec95a51",
+  "notes": "Maternal alcohol vs malformation under two score codings: PROC CORR and PROC FREQ CMH1; trailing multi-line comment text joined onto one line, no code changed."
+}

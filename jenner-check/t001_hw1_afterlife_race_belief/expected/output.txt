@@ -1,0 +1,193 @@
+                                                   The Jenner System               05:50 Monday, December 28, 2026     1
+
+                                            Obs    race     believe    count
+
+                                             1     white      yes       621
+                                             2     white      no        239
+                                             3     black      yes        89
+                                             4     black      no         42
+
+
+                                                   The Jenner System               05:50 Monday, December 28, 2026     2
+
+                                                   The FREQ Procedure
+
+                                                Table of race by believe
+
+                                          race      believe
+
+                                          Frequency|
+                                          Percent  |
+                                          Row Pct  |
+                                          Col Pct  |yes     |no      |  Total
+                                          ---------+--------+--------+
+                                          white    |    621 |    239 |    860
+                                                   |  62.66 |  24.12 |  86.78
+                                                   |  72.21 |  27.79 |
+                                                   |  87.46 |  85.05 |
+                                          ---------+--------+--------+
+                                          black    |     89 |     42 |    131
+                                                   |   8.98 |   4.24 |  13.22
+                                                   |  67.94 |  32.06 |
+                                                   |  12.54 |  14.95 |
+                                          ---------+--------+--------+
+                                          Total         710      281      991
+                                                      71.64    28.36   100.00
+
+
+                                        Statistics for Table of race by believe
+
+                                                Column 1 Risk Estimates
+
+                                                                  90%                Exact 90%
+                                       Risk        ASE     Confidence Limits     Confidence Limits
+                     -----------------------------------------------------------------------------
+                     Row 1           0.7221     0.0153     0.6970     0.7472     0.6958     0.7472
+                     Row 2           0.6794     0.0408     0.6123     0.7465     0.6059     0.7467
+                     Total           0.7164     0.0143     0.6929     0.7400     0.6919     0.7400
+
+                     Difference      0.0427     0.0435    -0.0289     0.1143
+
+                                             Difference is (Row 1 - Row 2)
+
+
+                                                Column 2 Risk Estimates
+
+                                                                  90%                Exact 90%
+                                       Risk        ASE     Confidence Limits     Confidence Limits
+                     -----------------------------------------------------------------------------
+                     Row 1           0.2779     0.0153     0.2528     0.3030     0.2528     0.3042
+                     Row 2           0.3206     0.0408     0.2535     0.3877     0.2533     0.3941
+                     Total           0.2836     0.0143     0.2600     0.3071     0.2600     0.3081
+
+                     Difference     -0.0427     0.0435    -0.1143     0.0289
+
+                                             Difference is (Row 1 - Row 2)
+
+                                                   Sample Size = 991
+
+
+                                                   The Jenner System               05:50 Monday, December 28, 2026     3
+
+                                                   The FREQ Procedure
+
+                                                Table of race by believe
+
+                                          race      believe
+
+                                          Frequency|
+                                          Percent  |
+                                          Row Pct  |
+                                          Col Pct  |yes     |no      |  Total
+                                          ---------+--------+--------+
+                                          white    |    621 |    239 |    860
+                                                   |  62.66 |  24.12 |  86.78
+                                                   |  72.21 |  27.79 |
+                                                   |  87.46 |  85.05 |
+                                          ---------+--------+--------+
+                                          black    |     89 |     42 |    131
+                                                   |   8.98 |   4.24 |  13.22
+                                                   |  67.94 |  32.06 |
+                                                   |  12.54 |  14.95 |
+                                          ---------+--------+--------+
+                                          Total         710      281      991
+                                                      71.64    28.36   100.00
+
+
+                                        Statistics for Table of race by believe
+
+                                             Odds Ratio and Relative Risks
+
+                           Statistic                        Value       90% Confidence Limits
+                           ------------------------------------------------------------------
+                           Odds Ratio                      1.2262        0.8794        1.7097
+                           Relative Risk (Column 1)        1.0629        0.9572        1.1801
+                           Relative Risk (Column 2)        0.8668        0.6902        1.0887
+
+                                                   Sample Size = 991
+
+
+                                                   The Jenner System               05:50 Monday, December 28, 2026     4
+
+                                                   The FREQ Procedure
+
+                                                Table of race by believe
+
+                                          race      believe
+
+                                          Frequency|
+                                          Expected |
+                                          Percent  |
+                                          Row Pct  |
+                                          Col Pct  |no      |yes     |  Total
+                                          ---------+--------+--------+
+                                          black    |     42 |     89 |    131
+                                                   | 37.145 | 93.855 |
+                                                   |   4.24 |   8.98 |  13.22
+                                                   |  32.06 |  67.94 |
+                                                   |  14.95 |  12.54 |
+                                          ---------+--------+--------+
+                                          white    |    239 |    621 |    860
+                                                   | 243.85 | 616.15 |
+                                                   |  24.12 |  62.66 |  86.78
+                                                   |  27.79 |  72.21 |
+                                                   |  85.05 |  87.46 |
+                                          ---------+--------+--------+
+                                          Total         281      710      991
+                                                      28.36    71.64   100.00
+
+
+                                        Statistics for Table of race by believe
+
+                                 Statistic                     DF       Value      Prob
+                                 ------------------------------------------------------
+                                 Chi-Square                     1      1.0205    0.3124
+                                 Likelihood Ratio Chi-Square    1      0.9995    0.3174
+                                 Continuity Adj. Chi-Square     1      0.8211    0.3649
+                                 Mantel-Haenszel Chi-Square     1      1.0195    0.3126
+                                 Phi Coefficient                       0.0321
+                                 Contingency Coefficient               0.0321
+                                 Cramer's V                            0.0321
+
+
+                                           Fisher's Exact Test
+                                           ----------------------------------
+                                           Cell (1,1) Frequency (F)        42
+                                           Left-sided Pr <= F          0.8669
+                                           Right-sided Pr >= F         0.1819
+
+                                           Table Probability (P)       0.0488
+                                           Two-sided Pr <= P           0.3489
+
+
+                                 Statistic                              Value       ASE
+                                 ------------------------------------------------------
+                                 Gamma                                 0.1016    0.1000
+                                 Kendall's Tau-b                       0.0321    0.0327
+                                 Stuart's Tau-c                        0.0196    0.0200
+
+                                 Somers' D C|R                         0.0427    0.0435
+                                 Somers' D R|C                         0.0241    0.0246
+
+                                 Pearson Correlation                   0.0321    0.0327
+                                 Spearman Correlation                  0.0321    0.0327
+
+                                 Lambda Asymmetric C|R                 0.0000    0.0000
+                                 Lambda Asymmetric R|C                 0.0000    0.0000
+                                 Lambda Symmetric                      0.0000    0.0000
+
+                                 Uncertainty Coefficient C|R           0.0008    0.0017
+                                 Uncertainty Coefficient R|C           0.0013    0.0026
+                                 Uncertainty Coefficient Symmetric     0.0010    0.0021
+
+
+                                             Odds Ratio and Relative Risks
+
+                           Statistic                        Value       95% Confidence Limits
+                           ------------------------------------------------------------------
+                           Odds Ratio                      1.2262        0.8252        1.8221
+                           Relative Risk (Column 1)        1.1537        0.8793        1.5136
+                           Relative Risk (Column 2)        0.9409        0.8305        1.0658
+
+                                                   Sample Size = 991
+

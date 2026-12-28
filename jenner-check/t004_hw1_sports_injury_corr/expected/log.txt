@@ -1,0 +1,40 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          *Exercise 4;
+5          *Creating data set;
+6
+7          data sports;
+8          input injury surgery count;
+9          cards;
+14         ;
+15         run;
+
+NOTE: The data set WORK.SPORTS has 4 observations and 3 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+16         proc corr data = sports;
+17         var injury surgery;
+18         freq count;
+19         run;
+NOTE: PROCEDURE CORR used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+20
+21         proc freq data = sports;
+22         tables injury*surgery/relrisk;
+23         weight count;
+24         run;
+NOTE: There were 4 observations read from the data set WORK.SPORTS.
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+25

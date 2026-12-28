@@ -1,0 +1,97 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          *Exercise Three;
+5          *Creating Data set;
+6          * Scores are coded as 1 2 3 4 5 ;
+7          data maternalalcohol;
+8          input  malform alcohol counts;
+9          cards;
+20         ;
+21         run;
+
+NOTE: The data set WORK.MATERNALALCOHOL has 10 observations and 3 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+22         proc print data = maternalalcohol;
+23         run;
+
+NOTE: There were 10 observations read from the data set WORK.MATERNALALCOHOL.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+24
+25
+26         proc corr data = maternalalcohol;
+27         var alcohol malform;
+28         freq counts;
+29         run; *Correlation of 0.0003;
+NOTE: PROCEDURE CORR used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+30
+31         proc freq data = maternalalcohol;
+32         tables alcohol*malform/chisq cmh1 measures scorout;
+33         weight counts;
+34         run; *Results shows that Likelihood Ratio Chi-Square with 4df, value of  12.0708 and p value of 0.0168. While Mantel-Haenszel Chi-Square with 1df, value of  12.8416 and p value of 0.0003. Both test having almost equal values. Manner in which score was coded didn't really affect values. Correlation of 0.0003 between variables was significant;
+NOTE: There were 10 observations read from the data set WORK.MATERNALALCOHOL.
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+35
+36         * Scores are coded as 0,0.5,1.5,4,8 ;
+37         data maternalalcohol2;
+38         input  malform alcohol counts;
+39         cards;
+50         ;
+51         run;
+
+NOTE: The data set WORK.MATERNALALCOHOL2 has 10 observations and 3 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+52         proc print data = maternalalcohol2;
+53         run;
+
+NOTE: There were 10 observations read from the data set WORK.MATERNALALCOHOL2.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+54
+55         proc corr data = maternalalcohol2;
+56         var alcohol malform;
+57         freq counts;
+58         run;*Correlation is 0.0244. Higher than previous method of scoring;
+NOTE: PROCEDURE CORR used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+59
+60
+61         proc freq data = maternalalcohol2;
+62         tables alcohol*malform/chisq cmh1 measures scorout;
+63         exact MHCHI;
+64         weight counts;
+65         run;
+NOTE: There were 10 observations read from the data set WORK.MATERNALALCOHOL2.
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.38 seconds
+      cpu time            0.38 seconds
+      
+
+66

@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_hw2_byssinosis_confounding",
+  "source_file": "ScriptHomeWorkTwo.sas",
+  "source_blob_sha": "1ab9c6310c09382738151fa67b7f92e23809463c",
+  "source_commit": "1c3d78726f1d0cd3af0d9a0e745350ceaec95a51",
+  "notes": "Byssinosis smoke/dust/disease confounding: PROC FREQ RELRISK on 2x2 and stratified tables; trailing multi-line comment text joined, later PROC FREQ steps not included."
+}
