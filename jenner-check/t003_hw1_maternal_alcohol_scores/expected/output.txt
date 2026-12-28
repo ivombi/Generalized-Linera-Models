@@ -1,0 +1,314 @@
+                                                   The Jenner System               05:50 Monday, December 28, 2026     1
+
+                                          Obs    malform    alcohol    counts
+
+                                            1       0          1        17066
+                                            2       0          2        14464
+                                            3       0          3          788
+                                            4       0          4          126
+                                            5       0          5           37
+                                            6       1          1           28
+                                            7       1          2           38
+                                            8       1          3            5
+                                            9       1          4            1
+                                           10       1          5            1
+
+
+                                                   The Jenner System               05:50 Monday, December 28, 2026     2
+
+                                                   The CORR Procedure
+
+                                            2  Variables:  alcohol  malform
+
+
+                                                   Simple Statistics
+
+                     Variable         N        Mean     Std Dev         Sum     Minimum     Maximum
+
+                     alcohol      32554     1.51057     0.57968       49175     1.00000     5.00000
+                     malform      32554     0.00224     0.04730    73.00000     0.00000     1.00000
+
+
+                                      Pearson Correlation Coefficients, N = 32554
+                                              Prob > |r| under H0: Rho=0
+
+                                                        alcohol       malform
+
+                                          alcohol       1.00000       0.01986
+                                                                       0.0003
+
+                                          malform       0.01986       1.00000
+                                                         0.0003
+
+                                                   The Jenner System               05:50 Monday, December 28, 2026     3
+
+                                                   The FREQ Procedure
+
+                                              Table of alcohol by malform
+
+                                          alcohol     malform
+
+                                          Frequency|
+                                          Percent  |
+                                          Row Pct  |
+                                          Col Pct  |       0|       1|  Total
+                                          ---------+--------+--------+
+                                                 1 |  17066 |     28 |  17094
+                                                   |  52.42 |   0.09 |  52.51
+                                                   |  99.84 |   0.16 |
+                                                   |  52.54 |  38.36 |
+                                          ---------+--------+--------+
+                                                 2 |  14464 |     38 |  14502
+                                                   |  44.43 |   0.12 |  44.55
+                                                   |  99.74 |   0.26 |
+                                                   |  44.53 |  52.05 |
+                                          ---------+--------+--------+
+                                                 3 |    788 |      5 |    793
+                                                   |   2.42 |   0.02 |   2.44
+                                                   |  99.37 |   0.63 |
+                                                   |   2.43 |   6.85 |
+                                          ---------+--------+--------+
+                                                 4 |    126 |      1 |    127
+                                                   |   0.39 |   0.00 |   0.39
+                                                   |  99.21 |   0.79 |
+                                                   |   0.39 |   1.37 |
+                                          ---------+--------+--------+
+                                                 5 |     37 |      1 |     38
+                                                   |   0.11 |   0.00 |   0.12
+                                                   |  97.37 |   2.63 |
+                                                   |   0.11 |   1.37 |
+                                          ---------+--------+--------+
+                                          Total       32481       73    32554
+                                                      99.78     0.22   100.00
+
+                                       Statistics for Table of alcohol by malform
+
+                                 Statistic                     DF       Value      Prob
+                                 ------------------------------------------------------
+                                 Chi-Square                     4     21.2099    0.0003
+                                 Likelihood Ratio Chi-Square    4     12.0708    0.0168
+                                 Mantel-Haenszel Chi-Square     1     12.8416    0.0003
+                                 Phi Coefficient                       0.0255
+                                 Contingency Coefficient               0.0255
+                                 Cramer's V                            0.0255
+
+                                  WARNING: 30% of the cells have expected counts less
+                                           than 5. Chi-Square may not be a valid test.
+
+
+                                 Statistic                              Value       ASE
+                                 ------------------------------------------------------
+                                 Gamma                                 0.3003    0.1030
+                                 Kendall's Tau-b                       0.0157    0.0058
+                                 Stuart's Tau-c                        0.0015    0.0006
+
+                                 Somers' D C|R                         0.0014    0.0006
+                                 Somers' D R|C                         0.1697    0.0616
+
+                                 Pearson Correlation                   0.0199    0.0073
+                                 Spearman Correlation                  0.0159    0.0058
+
+                                 Lambda Asymmetric C|R                 0.0000    0.0000
+                                 Lambda Asymmetric R|C                 0.0006    0.0005
+                                 Lambda Symmetric                      0.0006    0.0005
+
+                                 Uncertainty Coefficient C|R           0.0116    0.0078
+                                 Uncertainty Coefficient R|C           0.0002    0.0002
+                                 Uncertainty Coefficient Symmetric     0.0004    0.0003
+
+                                       Row Scores for Table of alcohol by malform
+
+                                                 Using the Table Scores
+
+                                                  alcohol        Score
+                                                  --------------------
+                                                  1                  1
+                                                  2                  2
+                                                  3                  3
+                                                  4                  4
+                                                  5                  5
+
+                                     Column Scores for Table of alcohol by malform
+
+                                                 Using the Table Scores
+
+                                                  malform        Score
+                                                  --------------------
+                                                  0                  0
+                                                  1                  1
+
+                                                  Sample Size = 32554
+
+
+                                       Summary Statistics for alcohol by malform
+
+                               Cochran-Mantel-Haenszel Statistics (Based on Table Scores)
+
+                            Statistic    Alternative Hypothesis    DF       Value      Prob
+                            ---------------------------------------------------------------
+                                1        Nonzero Correlation        1     12.8416    0.0003
+
+
+                                               Total Sample Size = 32554
+
+
+                                                   The Jenner System               05:50 Monday, December 28, 2026     4
+
+                                          Obs    malform    alcohol    counts
+
+                                            1       0         0.0       17066
+                                            2       0         0.5       14464
+                                            3       0         1.5         788
+                                            4       0         4.0         126
+                                            5       0         8.0          37
+                                            6       1         0.0          28
+                                            7       1         0.5          38
+                                            8       1         1.5           5
+                                            9       1         4.0           1
+                                           10       1         8.0           1
+
+
+                                                   The Jenner System               05:50 Monday, December 28, 2026     5
+
+                                                   The CORR Procedure
+
+                                            2  Variables:  alcohol  malform
+
+
+                                                   Simple Statistics
+
+                     Variable         N        Mean     Std Dev         Sum     Minimum     Maximum
+
+                     alcohol      32554     0.28422     0.47173        9253     0.00000     8.00000
+                     malform      32554     0.00224     0.04730    73.00000     0.00000     1.00000
+
+
+                                      Pearson Correlation Coefficients, N = 32554
+                                              Prob > |r| under H0: Rho=0
+
+                                                        alcohol       malform
+
+                                          alcohol       1.00000       0.02444
+                                                                       <.0001
+
+                                          malform       0.02444       1.00000
+                                                         <.0001
+
+                                                   The Jenner System               05:50 Monday, December 28, 2026     6
+
+                                                   The FREQ Procedure
+
+                                              Table of alcohol by malform
+
+                                          alcohol     malform
+
+                                          Frequency|
+                                          Percent  |
+                                          Row Pct  |
+                                          Col Pct  |       0|       1|  Total
+                                          ---------+--------+--------+
+                                                 0 |  17066 |     28 |  17094
+                                                   |  52.42 |   0.09 |  52.51
+                                                   |  99.84 |   0.16 |
+                                                   |  52.54 |  38.36 |
+                                          ---------+--------+--------+
+                                               0.5 |  14464 |     38 |  14502
+                                                   |  44.43 |   0.12 |  44.55
+                                                   |  99.74 |   0.26 |
+                                                   |  44.53 |  52.05 |
+                                          ---------+--------+--------+
+                                               1.5 |    788 |      5 |    793
+                                                   |   2.42 |   0.02 |   2.44
+                                                   |  99.37 |   0.63 |
+                                                   |   2.43 |   6.85 |
+                                          ---------+--------+--------+
+                                                 4 |    126 |      1 |    127
+                                                   |   0.39 |   0.00 |   0.39
+                                                   |  99.21 |   0.79 |
+                                                   |   0.39 |   1.37 |
+                                          ---------+--------+--------+
+                                                 8 |     37 |      1 |     38
+                                                   |   0.11 |   0.00 |   0.12
+                                                   |  97.37 |   2.63 |
+                                                   |   0.11 |   1.37 |
+                                          ---------+--------+--------+
+                                          Total       32481       73    32554
+                                                      99.78     0.22   100.00
+
+                                       Statistics for Table of alcohol by malform
+
+                                 Statistic                     DF       Value      Prob
+                                 ------------------------------------------------------
+                                 Chi-Square                     4     21.2099    0.0003
+                                 Likelihood Ratio Chi-Square    4     12.0708    0.0168
+                                 Mantel-Haenszel Chi-Square     1     19.4427    <.0001
+                                 Phi Coefficient                       0.0255
+                                 Contingency Coefficient               0.0255
+                                 Cramer's V                            0.0255
+
+                                  WARNING: 30% of the cells have expected counts less
+                                           than 5. Chi-Square may not be a valid test.
+
+                                            Mantel-Haenszel Chi-Square Test
+
+                                      Chi-Square                          19.4427
+                                      DF                                        1
+                                      Asymptotic Pr >  ChiSq               <.0001
+                                      Exact      Pr >= ChiSq               0.0010
+
+
+                                 Statistic                              Value       ASE
+                                 ------------------------------------------------------
+                                 Gamma                                 0.3003    0.1030
+                                 Kendall's Tau-b                       0.0157    0.0058
+                                 Stuart's Tau-c                        0.0015    0.0006
+
+                                 Somers' D C|R                         0.0014    0.0006
+                                 Somers' D R|C                         0.1697    0.0616
+
+                                 Pearson Correlation                   0.0244    0.0123
+                                 Spearman Correlation                  0.0159    0.0058
+
+                                 Lambda Asymmetric C|R                 0.0000    0.0000
+                                 Lambda Asymmetric R|C                 0.0006    0.0005
+                                 Lambda Symmetric                      0.0006    0.0005
+
+                                 Uncertainty Coefficient C|R           0.0116    0.0078
+                                 Uncertainty Coefficient R|C           0.0002    0.0002
+                                 Uncertainty Coefficient Symmetric     0.0004    0.0003
+
+                                       Row Scores for Table of alcohol by malform
+
+                                                 Using the Table Scores
+
+                                                  alcohol        Score
+                                                  --------------------
+                                                  0                  0
+                                                  0.5           0.5000
+                                                  1.5           1.5000
+                                                  4                  4
+                                                  8                  8
+
+                                     Column Scores for Table of alcohol by malform
+
+                                                 Using the Table Scores
+
+                                                  malform        Score
+                                                  --------------------
+                                                  0                  0
+                                                  1                  1
+
+                                                  Sample Size = 32554
+
+
+                                       Summary Statistics for alcohol by malform
+
+                               Cochran-Mantel-Haenszel Statistics (Based on Table Scores)
+
+                            Statistic    Alternative Hypothesis    DF       Value      Prob
+                            ---------------------------------------------------------------
+                                1        Nonzero Correlation        1     19.4427    <.0001
+
+
+                                               Total Sample Size = 32554
+

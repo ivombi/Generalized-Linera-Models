@@ -1,0 +1,544 @@
+                                                   The Jenner System               05:50 Monday, December 28, 2026     1
+
+                                                 The LOGISTIC Procedure
+
+                                                   Model Information              
+
+                                      Data Set                   WORK.EG          
+                                      Response Variable          response         
+                                      Number of Response Levels  3                
+                                      Model                      generalized logit
+                                      Optimization Technique     Newton-Raphson   
+
+
+                                           Number of Observations Read     80
+                                           Number of Observations Used     80
+
+
+                                                    Response Profile      
+
+                                              Ordered                Total
+                                                Value  response  Frequency
+
+                                                    1         1         49
+                                                    2         2         19
+                                                    3         3         12
+
+                                Logits modeled use response=3 as the reference category.
+
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+
+                                                  Model Fit Statistics      
+
+                                                                   Intercept
+                                                       Intercept         and
+                                            Criterion       Only  Covariates
+                                            ---------  ---------  ----------
+                                            AIC          152.199     150.398
+                                            SC           156.963     169.454
+                                            -2 Log L     148.199     134.398
+
+
+                                        Testing Global Null Hypothesis: BETA=0     
+
+                                    Test              Chi-Square     DF  Pr > ChiSq
+                                    ----------------  ----------  -----  ----------
+                                    Likelihood Ratio     13.8012      6      0.0319
+                                    Score                14.1073      6      0.0285
+                                    Wald                 12.7021      6      0.0480
+
+
+                                        Analysis of Maximum Likelihood Estimates               
+
+                                                               Standard        Wald            
+                         Parameter  response     DF  Estimate     Error  Chi-Square  Pr > ChiSq
+                         ---------  --------  -----  --------  --------  ----------  ----------
+                         Intercept  1             1    1.9459    0.7559      6.6265      0.0100
+                         Intercept  2             1  2.007E-9    1.0000      0.0000      1.0000
+                         d2         1             1    0.8873    1.2768      0.4829      0.4871
+                         d2         2             1    1.0986    1.5275      0.5173      0.4720
+                         d3         1             1   -0.7419    1.0024      0.5479      0.4592
+                         d3         2             1    1.0986    1.2019      0.8356      0.3607
+                         d4         1             1   -1.6582    0.9290      3.1859      0.0743
+                         d4         2             1   -0.1823    1.1690      0.0243      0.8761
+
+
+                                                 Odds Ratio Estimates             
+
+                                                          Point      95% Wald
+                                     Effect  response  Estimate  Confidence Limits
+                                     ------  --------  --------  -------  --------
+                                     d2      1            2.429    0.199    29.660
+                                     d2      2            3.000    0.150    59.890
+                                     d3      1            0.476    0.067     3.396
+                                     d3      2            3.000    0.285    31.633
+                                     d4      1            0.190    0.031     1.177
+                                     d4      2            0.833    0.084     8.240
+
+
+                                                   The Jenner System               05:50 Monday, December 28, 2026     2
+
+                                                 The LOGISTIC Procedure
+
+                                                   Model Information                 
+
+                                   Data Set                   WORK.EG                
+                                   Response Variable          response               
+                                   Number of Response Levels  3                      
+                                   Model                      adjacent-category logit
+                                   Optimization Technique     Newton-Raphson         
+
+
+                                           Number of Observations Read     80
+                                           Number of Observations Used     80
+
+
+                                                    Response Profile      
+
+                                              Ordered                Total
+                                                Value  response  Frequency
+
+                                                    1         1         49
+                                                    2         2         19
+                                                    3         3         12
+
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+
+                                    Deviance and Pearson Goodness-of-Fit Statistics
+
+                                    Criterion   Value     DF  Value/DF  Pr > ChiSq
+                                    ---------  ------  -----  --------  ----------
+                                    Deviance   3.2201      3    1.0734      0.3589
+                                    Pearson    3.2504      3    1.0835      0.3546
+
+                                              Number of unique profiles: 4
+
+
+                                                  Model Fit Statistics      
+
+                                                                   Intercept
+                                                       Intercept         and
+                                            Criterion       Only  Covariates
+                                            ---------  ---------  ----------
+                                            AIC          152.199     147.618
+                                            SC           156.963     159.528
+                                            -2 Log L     148.199     137.618
+
+
+                                        Testing Global Null Hypothesis: BETA=0     
+
+                                    Test              Chi-Square     DF  Pr > ChiSq
+                                    ----------------  ----------  -----  ----------
+                                    Likelihood Ratio     10.5811      3      0.0142
+                                    Score                10.0544      3      0.0181
+                                    Wald                  8.8058      3      0.0320
+
+
+                                        Analysis of Maximum Likelihood Estimates           
+
+                                                           Standard        Wald            
+                             Parameter       DF  Estimate     Error  Chi-Square  Pr > ChiSq
+                             -----------  -----  --------  --------  ----------  ----------
+                             Intercept 1      1    1.3081    0.4349      9.0464      0.0026
+                             Intercept 2      1    1.0793    0.5610      3.7017      0.0544
+                             d2               1    0.3101    0.5823      0.2837      0.5943
+                             d3               1   -0.7150    0.4836      2.1857      0.1393
+                             d4               1   -1.0409    0.4914      4.4863      0.0342
+
+
+                                                 Odds Ratio Estimates        
+
+                                                     Point      95% Wald
+                                          Effect  Estimate  Confidence Limits
+                                          ------  --------  --------  -------
+                                          d2         1.364     0.436    4.269
+                                          d3         0.489     0.190    1.262
+                                          d4         0.353     0.135    0.925
+
+
+                             Association of Predicted Probabilities and Observed Responses
+
+                             Percent Concordant   57.0  Somers' D  0.367
+                             Percent Discordant   20.3  Gamma      0.474
+                             Percent Tied         22.7  Tau-a      0.203
+                             Pairs                1747  c          0.683
+
+
+                                                   The Jenner System               05:50 Monday, December 28, 2026     3
+
+                                                 The LOGISTIC Procedure
+
+                                                   Model Information                 
+
+                                   Data Set                   WORK.EG                
+                                   Response Variable          response               
+                                   Number of Response Levels  3                      
+                                   Model                      adjacent-category logit
+                                   Optimization Technique     Newton-Raphson ridge   
+
+
+                                           Number of Observations Read     80
+                                           Number of Observations Used     80
+
+
+                                                    Response Profile      
+
+                                              Ordered                Total
+                                                Value  response  Frequency
+
+                                                    1         1         49
+                                                    2         2         19
+                                                    3         3         12
+
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+
+                                                  Model Fit Statistics      
+
+                                                                   Intercept
+                                                       Intercept         and
+                                            Criterion       Only  Covariates
+                                            ---------  ---------  ----------
+                                            AIC          152.199     150.398
+                                            SC           156.963     169.454
+                                            -2 Log L     148.199     134.398
+
+
+                                        Testing Global Null Hypothesis: BETA=0     
+
+                                    Test              Chi-Square     DF  Pr > ChiSq
+                                    ----------------  ----------  -----  ----------
+                                    Likelihood Ratio     13.8012      6      0.0319
+                                    Score                14.1073      6      0.0285
+                                    Wald                 12.7021      6      0.0480
+
+
+                                        Analysis of Maximum Likelihood Estimates               
+
+                                                               Standard        Wald            
+                         Parameter  response     DF  Estimate     Error  Chi-Square  Pr > ChiSq
+                         ---------  --------  -----  --------  --------  ----------  ----------
+                         Intercept  1             1    1.9459    0.7559      6.6265      0.0100
+                         Intercept  2             1  1.02E-15    1.0000      0.0000      1.0000
+                         d2         1             1   -0.2113    0.9816      0.0463      0.8296
+                         d2         2             1    1.0986    1.5275      0.5173      0.4720
+                         d3         1             1   -1.8405    0.8846      4.3290      0.0375
+                         d3         2             1    1.0986    1.2019      0.8356      0.3607
+                         d4         1             1   -1.4759    0.9468      2.4300      0.1190
+                         d4         2             1   -0.1823    1.1690      0.0243      0.8761
+
+
+                                                 Odds Ratio Estimates             
+
+                                                          Point      95% Wald
+                                     Effect  response  Estimate  Confidence Limits
+                                     ------  --------  --------  -------  --------
+                                     d2      1            0.810    0.118     5.544
+                                     d2      2            3.000    0.150    59.890
+                                     d3      1            0.159    0.028     0.899
+                                     d3      2            3.000    0.285    31.633
+                                     d4      1            0.229    0.036     1.462
+                                     d4      2            0.833    0.084     8.240
+
+
+                             Association of Predicted Probabilities and Observed Responses
+
+                             Percent Concordant   57.0  Somers' D  0.367
+                             Percent Discordant   20.3  Gamma      0.474
+                             Percent Tied         22.7  Tau-a      0.203
+                             Pairs                1747  c          0.683
+
+
+                                                   The Jenner System               05:50 Monday, December 28, 2026     4
+
+                                                 The LOGISTIC Procedure
+
+                                                   Model Information             
+
+                                      Data Set                   WORK.EG         
+                                      Response Variable          response        
+                                      Number of Response Levels  3               
+                                      Model                      cumulative logit
+                                      Optimization Technique     Fisher's scoring
+
+
+                                           Number of Observations Read     80
+                                           Number of Observations Used     80
+
+
+                                                    Response Profile      
+
+                                              Ordered                Total
+                                                Value  response  Frequency
+
+                                                    1         1         49
+                                                    2         2         19
+                                                    3         3         12
+
+                           Probabilities modeled are cumulated over the lower Ordered Values.
+
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+
+                                    Score Test for the Proportional Odds Assumption
+
+                                    Chi-Square     DF  Pr > ChiSq
+                                    ----------  -----  ----------
+                                        2.6495      3      0.4489
+
+
+                                    Deviance and Pearson Goodness-of-Fit Statistics
+
+                                    Criterion   Value     DF  Value/DF  Pr > ChiSq
+                                    ---------  ------  -----  --------  ----------
+                                    Deviance   2.4800      3    0.8267      0.4789
+                                    Pearson    2.5126      3    0.8375      0.4730
+
+                                              Number of unique profiles: 4
+
+
+                                                  Model Fit Statistics      
+
+                                                                   Intercept
+                                                       Intercept         and
+                                            Criterion       Only  Covariates
+                                            ---------  ---------  ----------
+                                            AIC          152.199     146.878
+                                            SC           156.963     158.788
+                                            -2 Log L     148.199     136.878
+
+
+                                        Testing Global Null Hypothesis: BETA=0     
+
+                                    Test              Chi-Square     DF  Pr > ChiSq
+                                    ----------------  ----------  -----  ----------
+                                    Likelihood Ratio     11.3213      3      0.0101
+                                    Score                10.6767      3      0.0136
+                                    Wald                 10.4238      3      0.0153
+
+
+                                        Analysis of Maximum Likelihood Estimates           
+
+                                                           Standard        Wald            
+                             Parameter       DF  Estimate     Error  Chi-Square  Pr > ChiSq
+                             -----------  -----  --------  --------  ----------  ----------
+                             Intercept 1      1    1.1922    0.5542      4.6282      0.0315
+                             Intercept 2      1    2.6091    0.6186     17.7881      <.0001
+                             d2               1    0.2625    0.7836      0.1122      0.7377
+                             d3               1   -1.2160    0.6871      3.1318      0.0768
+                             d4               1   -1.6481    0.7039      5.4823      0.0192
+
+
+                                                 Odds Ratio Estimates        
+
+                                                     Point      95% Wald
+                                          Effect  Estimate  Confidence Limits
+                                          ------  --------  --------  -------
+                                          d2         1.300     0.280    6.040
+                                          d3         0.296     0.077    1.140
+                                          d4         0.192     0.048    0.765
+
+
+                             Association of Predicted Probabilities and Observed Responses
+
+                             Percent Concordant   57.0  Somers' D  0.367
+                             Percent Discordant   20.3  Gamma      0.474
+                             Percent Tied         22.7  Tau-a      0.203
+                             Pairs                1747  c          0.683
+
+
+                                                   The Jenner System               05:50 Monday, December 28, 2026     5
+
+                                                 The LOGISTIC Procedure
+
+                                                   Model Information              
+
+                                      Data Set                   WORK.EG          
+                                      Response Variable          response         
+                                      Number of Response Levels  3                
+                                      Model                      cumulative probit
+                                      Optimization Technique     Fisher's scoring 
+
+
+                                           Number of Observations Read     80
+                                           Number of Observations Used     80
+
+
+                                                    Response Profile      
+
+                                              Ordered                Total
+                                                Value  response  Frequency
+
+                                                    1         1         49
+                                                    2         2         19
+                                                    3         3         12
+
+                           Probabilities modeled are cumulated over the lower Ordered Values.
+
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+
+                                       Score Test for the Equal Slopes Assumption
+
+                                       Chi-Square     DF  Pr > ChiSq
+                                       ----------  -----  ----------
+                                           2.9482      3      0.3997
+
+
+                                    Deviance and Pearson Goodness-of-Fit Statistics
+
+                                    Criterion   Value     DF  Value/DF  Pr > ChiSq
+                                    ---------  ------  -----  --------  ----------
+                                    Deviance   2.8377      3    0.9459      0.4173
+                                    Pearson    2.8849      3    0.9616      0.4097
+
+                                              Number of unique profiles: 4
+
+
+                                                  Model Fit Statistics      
+
+                                                                   Intercept
+                                                       Intercept         and
+                                            Criterion       Only  Covariates
+                                            ---------  ---------  ----------
+                                            AIC          152.199     147.236
+                                            SC           156.963     159.146
+                                            -2 Log L     148.199     137.236
+
+
+                                        Testing Global Null Hypothesis: BETA=0     
+
+                                    Test              Chi-Square     DF  Pr > ChiSq
+                                    ----------------  ----------  -----  ----------
+                                    Likelihood Ratio     10.9635      3      0.0119
+                                    Score                10.3779      3      0.0156
+                                    Wald                 10.6446      3      0.0138
+
+
+                                        Analysis of Maximum Likelihood Estimates           
+
+                                                           Standard        Wald            
+                             Parameter       DF  Estimate     Error  Chi-Square  Pr > ChiSq
+                             -----------  -----  --------  --------  ----------  ----------
+                             Intercept 1      1    0.6744    0.3116      4.6838      0.0304
+                             Intercept 2      1    1.5002    0.3379     19.7095      <.0001
+                             d2               1    0.1960    0.4355      0.2026      0.6527
+                             d3               1   -0.6566    0.3962      2.7466      0.0975
+                             d4               1   -0.9410    0.4059      5.3752      0.0204
+
+
+                             Association of Predicted Probabilities and Observed Responses
+
+                             Percent Concordant   57.0  Somers' D  0.367
+                             Percent Discordant   20.3  Gamma      0.474
+                             Percent Tied         22.7  Tau-a      0.203
+                             Pairs                1747  c          0.683
+
+
+                                                   The Jenner System               05:50 Monday, December 28, 2026     6
+
+                                                 The LOGISTIC Procedure
+
+                                                   Model Information              
+
+                                     Data Set                   WORK.EG           
+                                     Response Variable          response          
+                                     Number of Response Levels  3                 
+                                     Model                      cumulative cloglog
+                                     Optimization Technique     Fisher's scoring  
+
+
+                                           Number of Observations Read     80
+                                           Number of Observations Used     80
+
+
+                                                    Response Profile      
+
+                                              Ordered                Total
+                                                Value  response  Frequency
+
+                                                    1         1         49
+                                                    2         2         19
+                                                    3         3         12
+
+                           Probabilities modeled are cumulated over the lower Ordered Values.
+
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+
+                                       Score Test for the Equal Slopes Assumption
+
+                                       Chi-Square     DF  Pr > ChiSq
+                                       ----------  -----  ----------
+                                           4.0388      3      0.2573
+
+
+                                    Deviance and Pearson Goodness-of-Fit Statistics
+
+                                    Criterion   Value     DF  Value/DF  Pr > ChiSq
+                                    ---------  ------  -----  --------  ----------
+                                    Deviance   3.8900      3    1.2967      0.2736
+                                    Pearson    3.9361      3    1.3120      0.2684
+
+                                              Number of unique profiles: 4
+
+
+                                                  Model Fit Statistics      
+
+                                                                   Intercept
+                                                       Intercept         and
+                                            Criterion       Only  Covariates
+                                            ---------  ---------  ----------
+                                            AIC          152.199     148.288
+                                            SC           156.963     160.198
+                                            -2 Log L     148.199     138.288
+
+
+                                        Testing Global Null Hypothesis: BETA=0     
+
+                                    Test              Chi-Square     DF  Pr > ChiSq
+                                    ----------------  ----------  -----  ----------
+                                    Likelihood Ratio      9.9113      3      0.0193
+                                    Score                 9.3362      3      0.0251
+                                    Wald                  9.5436      3      0.0229
+
+
+                                        Analysis of Maximum Likelihood Estimates           
+
+                                                           Standard        Wald            
+                             Parameter       DF  Estimate     Error  Chi-Square  Pr > ChiSq
+                             -----------  -----  --------  --------  ----------  ----------
+                             Intercept 1      1    0.2268    0.2699      0.7060      0.4008
+                             Intercept 2      1    0.9921    0.2768     12.8450      0.0003
+                             d2               1    0.2238    0.3601      0.3861      0.5343
+                             d3               1   -0.4689    0.3583      1.7130      0.1906
+                             d4               1   -0.8448    0.3868      4.7711      0.0289
+
+
+                             Association of Predicted Probabilities and Observed Responses
+
+                             Percent Concordant   57.0  Somers' D  0.367
+                             Percent Discordant   20.3  Gamma      0.474
+                             Percent Tied         22.7  Tau-a      0.203
+                             Pairs                1747  c          0.683
+

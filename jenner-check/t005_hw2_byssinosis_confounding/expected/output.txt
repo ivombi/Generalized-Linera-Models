@@ -1,0 +1,199 @@
+                                                   The Jenner System               05:50 Monday, December 28, 2026     1
+
+                                                   The FREQ Procedure
+
+                                                Table of smoke by dusty
+
+                                          smoke     dusty
+
+                                          Frequency|
+                                          Percent  |
+                                          Row Pct  |
+                                          Col Pct  |       0|       1|  Total
+                                          ---------+--------+--------+
+                                                 0 |   2733 |    445 |   3178
+                                                   |  50.57 |   8.23 |  58.81
+                                                   |  86.00 |  14.00 |
+                                                   |  57.60 |  67.53 |
+                                          ---------+--------+--------+
+                                                 1 |   2012 |    214 |   2226
+                                                   |  37.23 |   3.96 |  41.19
+                                                   |  90.39 |   9.61 |
+                                                   |  42.40 |  32.47 |
+                                          ---------+--------+--------+
+                                          Total        4745      659     5404
+                                                      87.81    12.19   100.00
+
+
+                                         Statistics for Table of smoke by dusty
+
+                                             Odds Ratio and Relative Risks
+
+                           Statistic                        Value       95% Confidence Limits
+                           ------------------------------------------------------------------
+                           Odds Ratio                      0.6532        0.5495        0.7765
+                           Relative Risk (Column 1)        0.9514        0.9331        0.9702
+                           Relative Risk (Column 2)        1.4565        1.2489        1.6987
+
+                                                   Sample Size = 5404
+
+
+                                                   The Jenner System               05:50 Monday, December 28, 2026     2
+
+                                                   The FREQ Procedure
+
+                                               Table of smoke by diseased
+
+                                          smoke     diseased
+
+                                          Frequency|
+                                          Percent  |
+                                          Row Pct  |
+                                          Col Pct  |       0|       1|  Total
+                                          ---------+--------+--------+
+                                                 0 |   3060 |    118 |   3178
+                                                   |  56.62 |   2.18 |  58.81
+                                                   |  96.29 |   3.71 |
+                                                   |  58.35 |  73.75 |
+                                          ---------+--------+--------+
+                                                 1 |   2184 |     42 |   2226
+                                                   |  40.41 |   0.78 |  41.19
+                                                   |  98.11 |   1.89 |
+                                                   |  41.65 |  26.25 |
+                                          ---------+--------+--------+
+                                          Total        5244      160     5404
+                                                      97.04     2.96   100.00
+
+
+                                       Statistics for Table of smoke by diseased
+
+                                             Odds Ratio and Relative Risks
+
+                           Statistic                        Value       95% Confidence Limits
+                           ------------------------------------------------------------------
+                           Odds Ratio                      0.4987        0.3492        0.7122
+                           Relative Risk (Column 1)        0.9814        0.9727        0.9902
+                           Relative Risk (Column 2)        1.9679        1.3896        2.7869
+
+                                                   Sample Size = 5404
+
+
+                                                   The Jenner System               05:50 Monday, December 28, 2026     3
+
+                                                   The FREQ Procedure
+
+                                              Table 1 of dusty by diseased
+                                                Controlling for smoke=0
+
+                                          dusty     diseased
+
+                                          Frequency|
+                                          Percent  |
+                                          Row Pct  |
+                                          Col Pct  |       0|       1|  Total
+                                          ---------+--------+--------+
+                                                 0 |   2696 |     37 |   2733
+                                                   |  84.83 |   1.16 |  86.00
+                                                   |  98.65 |   1.35 |
+                                                   |  88.10 |  31.36 |
+                                          ---------+--------+--------+
+                                                 1 |    364 |     81 |    445
+                                                   |  11.45 |   2.55 |  14.00
+                                                   |  81.80 |  18.20 |
+                                                   |  11.90 |  68.64 |
+                                          ---------+--------+--------+
+                                          Total        3060      118     3178
+                                                      96.29     3.71   100.00
+
+                                      Statistics for Table 1 of dusty by diseased
+                                                Controlling for smoke=0
+
+
+                                             Odds Ratio and Relative Risks
+
+                           Statistic                        Value       95% Confidence Limits
+                           ------------------------------------------------------------------
+                           Odds Ratio                     16.2144       10.8253       24.2864
+                           Relative Risk (Column 1)        1.2060        1.1540        1.2603
+                           Relative Risk (Column 2)        0.0744        0.0511        0.1083
+
+                                                   Sample Size = 3178
+
+
+                                              Table 2 of dusty by diseased
+                                                Controlling for smoke=1
+
+                                          dusty     diseased
+
+                                          Frequency|
+                                          Percent  |
+                                          Row Pct  |
+                                          Col Pct  |       0|       1|  Total
+                                          ---------+--------+--------+
+                                                 0 |   1988 |     24 |   2012
+                                                   |  89.31 |   1.08 |  90.39
+                                                   |  98.81 |   1.19 |
+                                                   |  91.03 |  57.14 |
+                                          ---------+--------+--------+
+                                                 1 |    196 |     18 |    214
+                                                   |   8.81 |   0.81 |   9.61
+                                                   |  91.59 |   8.41 |
+                                                   |   8.97 |  42.86 |
+                                          ---------+--------+--------+
+                                          Total        2184       42     2226
+                                                      98.11     1.89   100.00
+
+                                      Statistics for Table 2 of dusty by diseased
+                                                Controlling for smoke=1
+
+
+                                             Odds Ratio and Relative Risks
+
+                           Statistic                        Value       95% Confidence Limits
+                           ------------------------------------------------------------------
+                           Odds Ratio                      7.6071        4.0576       14.2618
+                           Relative Risk (Column 1)        1.0788        1.0356        1.1238
+                           Relative Risk (Column 2)        0.1418        0.0782        0.2570
+
+                                                   Sample Size = 2226
+
+
+                                                   The Jenner System               05:50 Monday, December 28, 2026     4
+
+                                                   The FREQ Procedure
+
+                                               Table of dusty by diseased
+
+                                          dusty     diseased
+
+                                          Frequency|
+                                          Percent  |
+                                          Row Pct  |
+                                          Col Pct  |       0|       1|  Total
+                                          ---------+--------+--------+
+                                                 0 |   4684 |     61 |   4745
+                                                   |  86.68 |   1.13 |  87.81
+                                                   |  98.71 |   1.29 |
+                                                   |  89.32 |  38.13 |
+                                          ---------+--------+--------+
+                                                 1 |    560 |     99 |    659
+                                                   |  10.36 |   1.83 |  12.19
+                                                   |  84.98 |  15.02 |
+                                                   |  10.68 |  61.88 |
+                                          ---------+--------+--------+
+                                          Total        5244      160     5404
+                                                      97.04     2.96   100.00
+
+
+                                       Statistics for Table of dusty by diseased
+
+                                             Odds Ratio and Relative Risks
+
+                           Statistic                        Value       95% Confidence Limits
+                           ------------------------------------------------------------------
+                           Odds Ratio                     13.5748        9.7510       18.8981
+                           Relative Risk (Column 1)        1.1617        1.1248        1.1998
+                           Relative Risk (Column 2)        0.0856        0.0629        0.1165
+
+                                                   Sample Size = 5404
+

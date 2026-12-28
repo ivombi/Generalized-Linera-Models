@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_hw1_afterlife_race_belief",
+  "source_file": "ScriptHomeWorkOne.sas",
+  "source_blob_sha": "d5512c9a3298a5498f278292f34e7de086627fa4",
+  "source_commit": "1c3d78726f1d0cd3af0d9a0e745350ceaec95a51",
+  "notes": "Race x belief-in-afterlife 2x2 table: PROC FREQ with RISKDIFF, RELRISK, CHISQ; script unmodified."
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_glmproject_eg_multinomial",
+  "source_file": "GLMProject.sas",
+  "source_blob_sha": "42b7d68a47f2a41400db88401be047dfa727f69d",
+  "source_commit": "1c3d78726f1d0cd3af0d9a0e745350ceaec95a51",
+  "notes": "GLM project multi-category models: baseline-category, adjacent-logit and cumulative logit/probit/cloglog PROC LOGISTIC fits on simulated EG rows (datalines in place of EG.dat)."
+}

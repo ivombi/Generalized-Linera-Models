@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_hw1_breast_cancer_exam",
+  "source_file": "ScriptHomeWorkOne.sas",
+  "source_blob_sha": "d5512c9a3298a5498f278292f34e7de086627fa4",
+  "source_commit": "1c3d78726f1d0cd3af0d9a0e745350ceaec95a51",
+  "notes": "Breast-cancer test recency x detection likelihood: PROC FREQ CHISQ/CMH/MEASURES; script unmodified."
+}

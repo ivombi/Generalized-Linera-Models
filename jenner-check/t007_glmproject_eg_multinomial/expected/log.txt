@@ -1,0 +1,108 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4
+5          *Author:Kubam Ivo
+6          Purpose:GLM Project
+7          Date: 1/4/2019;
+8
+9          *Importing data set;
+10         data eg;
+11         input id dose response;
+12         if response = 2 or response = 3 then response_new = 1; *Creating a new variable to hold binary response:dead or malform = 1 and normal = 0;
+13         else response_new = 0;
+14         *creating dummies for dose;
+15         d2=0;d3=0;d4=0;
+16         if dose = 0.75 then d2 = 1; if dose = 1.5 then d3=1;if dose=3 then d4=1;
+17         datalines;
+98         ;
+99         run;
+
+NOTE: The data set WORK.EG has 80 observations and 7 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+100
+101        *Printing imported dataset"
+102        proc print data = eg;
+103        run;
+104
+105        /*Baseline Logit, no clustering*/
+106        proc logistic data = eg;
+107        model response(ref='3')= d2 d3 d4/link=glogit aggregate=(d2 d3 d4) scale =none;
+108        run;
+NOTE: PROC LOGISTIC is fitting the generalized logit model. The logits modeled contrast each response category against the reference category (response=3).
+NOTE: Convergence criterion (GCONV=1E-8) satisfied.
+NOTE: There were 80 observations read from the data set WORK.EG.
+NOTE: PROCEDURE LOGISTIC used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+109
+110        /*Adjacent logit model with equal slopes, no clustering*/
+111        proc logistic data = eg;
+112        model response = d2 d3 d4/link=alogit aggregate=(d2 d3 d4) scale = none;
+113        run;
+NOTE: Convergence criterion (GCONV=1E-8) satisfied.
+NOTE: There were 80 observations read from the data set WORK.EG.
+NOTE: PROCEDURE LOGISTIC used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+114
+115        /*Adjacent logit model with unequal slopes,no clustering*/
+116        proc logistic data = eg;
+117        model response = d2 d3 d4/link=alogit unequalslopes=(d2 d3 d4) aggregate=(d2 d3 d4) scale = none;
+118        run;
+NOTE: Convergence criterion (GCONV=1E-8) satisfied.
+NOTE: There were 80 observations read from the data set WORK.EG.
+NOTE: PROCEDURE LOGISTIC used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+119
+120        /*Cummulative-link models*/
+121        /*Proportional odds model, no clustering*/
+122        proc logistic data = eg;
+123        model response = d2 d3 d4 /aggregate link=logit scale=none;
+124        run;
+NOTE: PROC LOGISTIC is fitting the cumulative logit model. The probabilities modeled are summed over the responses having the lower Ordered Values in the Response Profile table. Use the response variable option DESCENDING if you want to reverse the assignment of Ordered Values to the response levels.
+NOTE: Convergence criterion (GCONV=1E-8) satisfied.
+NOTE: There were 80 observations read from the data set WORK.EG.
+NOTE: PROCEDURE LOGISTIC used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+125
+126        /*cummulative-probits model, no clustering*/
+127        proc logistic data = eg;
+128        model response = d2 d3 d4 /aggregate link=probit scale=none;
+129        run;
+NOTE: PROC LOGISTIC is fitting the cumulative probit model. The probabilities modeled are summed over the responses having the lower Ordered Values in the Response Profile table. Use the response variable option DESCENDING if you want to reverse the assignment of Ordered Values to the response levels.
+NOTE: Convergence criterion (GCONV=1E-8) satisfied.
+NOTE: There were 80 observations read from the data set WORK.EG.
+NOTE: PROCEDURE LOGISTIC used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+130
+131        /*cummulative-log-log link model, no clustering*/
+132        proc logistic data = eg;
+133        model response = d2 d3 d4 /aggregate link=cloglog scale=none;
+134        run;
+NOTE: PROC LOGISTIC is fitting the cumulative cloglog model. The probabilities modeled are summed over the responses having the lower Ordered Values in the Response Profile table. Use the response variable option DESCENDING if you want to reverse the assignment of Ordered Values to the response levels.
+NOTE: Convergence criterion (GCONV=1E-8) satisfied.
+NOTE: There were 80 observations read from the data set WORK.EG.
+NOTE: PROCEDURE LOGISTIC used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+

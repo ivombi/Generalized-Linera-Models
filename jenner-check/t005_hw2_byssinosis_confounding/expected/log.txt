@@ -1,0 +1,70 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          *Creating Byssinosis data set;
+5
+6          data byssinosis;
+7          input smoke dusty diseased count;
+8          cards;
+17         run;
+
+NOTE: The data set WORK.BYSSINOSIS has 8 observations and 4 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+18
+19         *Testing if smoke is a confounder;
+20
+21         *smoke vs dust;
+22         proc freq data= byssinosis;
+23         tables smoke*dusty/relrisk;
+24         weight count;
+25         run; *Results gives an OR of 0.6532 which indicates a dependency between smoke and dust;
+NOTE: There were 8 observations read from the data set WORK.BYSSINOSIS.
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+26
+27         *smoke vs disease;
+28         proc freq data= byssinosis;
+29         tables smoke*diseased/relrisk;
+30         weight count;
+31         run; *Results gives an OR of 0.4987 which indicates a dependency between smoke and diseased.The odds of not been diseased for those not smoking is 0.4987 lower than those who smoke. Indirectly Those who smoke have a higher chance of been diseased ;
+NOTE: There were 8 observations read from the data set WORK.BYSSINOSIS.
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+32
+33         *Interpretation: smoke is a confounder because it is associtated with dust and diseased;
+34
+35         *Also we can test for confounding by comparing marginal vs partial OR;
+36         *Partial OR;
+37         proc freq data = byssinosis;
+38         tables smoke*dusty*diseased/relrisk;
+39         weight count;
+40         run; * results: OR for dusty vs diseased for smoke yes is 7.6071 and for smoke No is 16.2144;
+NOTE: There were 8 observations read from the data set WORK.BYSSINOSIS.
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+41
+42         *Marginal OR;
+43         proc freq data = byssinosis;
+44         tables dusty*diseased/relrisk;
+45         weight count;
+46         run; *Results: OR for dusty and diseased without controlling for smoke is 13.5748;
+NOTE: There were 8 observations read from the data set WORK.BYSSINOSIS.
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
